@@ -1,0 +1,14 @@
+.idea
+*.iml
+*.csv
+output/*
+.env
+test.pdf
+
+/jobReasoning/output/
+/.venv/
+/jobReasoning/ocr_texts/
+/clovaEmbedding/llm_json_output_fraction/
+/jobReasoning/ocr_texts/
+/opensearch/embeddings_bulk.ndjson
+/clovaEmbedding/embedding/
